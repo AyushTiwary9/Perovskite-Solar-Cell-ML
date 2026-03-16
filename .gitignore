@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Dataset (87 MB - too large for GitHub; download instructions in README)
+Perovskite_database_content_all_data.csv
+
+# macOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Matplotlib cache
+.matplotlib/
+
+# Temporary files
+*.py.bak
+executed_notebook.ipynb
